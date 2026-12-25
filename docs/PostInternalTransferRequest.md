@@ -25,7 +25,7 @@ const example = {
   "receiverAccountNumber": 987654,
   "amount": 100.5,
   "description": Pagamento referente a fatura #1234,
-  "callbackUrl": https://webhook.cool/,
+  "callbackUrl": https://seu-sistema.example.com/webhooks/pix,
   "clientReference": transfer_abc_123,
   "virtualAccount": loja-centro-01,
 } satisfies PostInternalTransferRequest

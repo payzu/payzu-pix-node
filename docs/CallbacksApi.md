@@ -192,7 +192,7 @@ async function example() {
     // string | Filtra por ID de callback (optional)
     id: cm3w7l9v20001q8f2u6c1y4be,
     // string | Filtra por callback URL (optional)
-    url: https://webhook.cool/,
+    url: https://seu-sistema.example.com/webhooks/pix,
     // number | Status HTTP devolvido pelo seu endpoint. (optional)
     status: 200,
     // string | ID da transação. (optional)
@@ -238,7 +238,7 @@ example().catch(console.error);
 | **createdAtFrom** | `Date` | Data de criação inicial. | [Optional] [Defaults to `undefined`] |
 | **createdAtTo** | `Date` | Data de criação final. | [Optional] [Defaults to `undefined`] |
 | **webhookId** | `string` | Id do webhook. | [Optional] [Defaults to `undefined`] |
-| **eventType** | `WebhookEventType` | Tipo de evento do webhook. | [Optional] [Defaults to `undefined`] [Enum: TRANSACTION_PENDING, TRANSACTION_COMPLETED, TRANSACTION_CANCELED, TRANSACTION_WAITING_FOR_REFUND, TRANSACTION_REFUNDED, TRANSACTION_EXPIRED, TRANSACTION_ERROR, TRANSACTION_SUSPECTED_FRAUD, TRANSACTION_SUSPECTED_FRAUD_REVERSAL, INFRACTION_CHANGED] |
+| **eventType** | `WebhookEventType` | Tipo de evento do webhook. | [Optional] [Defaults to `undefined`] [Enum: TRANSACTION_PENDING, TRANSACTION_COMPLETED, TRANSACTION_CANCELED, TRANSACTION_WAITING_FOR_REFUND, TRANSACTION_REFUNDED, TRANSACTION_EXPIRED, TRANSACTION_ERROR, TRANSACTION_SUSPECTED_FRAUD, TRANSACTION_SUSPECTED_FRAUD_REVERSAL, INFRACTION_CHANGED, WITHDRAW_BATCH_ITEM_REFUSED, WITHDRAW_BATCH_FINISHED] |
 
 ### Return type
 

@@ -24,7 +24,7 @@ const example = {
   "amount": 2,
   "pixKey": teste@teste.com,
   "pixType": email,
-  "callbackUrl": https://webhook.cool/,
+  "callbackUrl": https://seu-sistema.example.com/webhooks/pix,
   "clientReference": withdraw_98765,
   "description": Weekly payout,
   "virtualAccount": loja-centro-01,

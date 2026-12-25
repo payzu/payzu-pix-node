@@ -23,7 +23,7 @@ import type { PostPixRequest } from 'payzu-pix'
 // TODO: Update the object below with actual values
 const example = {
   "amount": 10.9,
-  "callbackUrl": https://webhook.cool/,
+  "callbackUrl": https://seu-sistema.example.com/webhooks/pix,
   "generatedName": John Doe,
   "generatedEmail": john.doe@example.com,
   "generatedDocument": 12345678901,
