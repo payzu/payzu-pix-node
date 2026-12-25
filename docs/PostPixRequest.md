@@ -26,7 +26,7 @@ const example = {
   "callbackUrl": https://seu-sistema.example.com/webhooks/pix,
   "generatedName": John Doe,
   "generatedEmail": john.doe@example.com,
-  "generatedDocument": 12345678901,
+  "generatedDocument": 12345678909,
   "expiresIn": 600,
   "clientReference": order_12345,
   "virtualAccount": loja-centro-01,

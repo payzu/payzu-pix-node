@@ -305,7 +305,7 @@ async function example() {
     // string | Status do depósito, vários separados por vírgula.  `PENDING` `APPROVED` `REJECTED` `EXPIRED` `COMPLETED` (optional)
     status: PENDING,
     // string | CPF ou CNPJ (14 caracteres, numérico ou alfanumérico com letras maiúsculas), sem máscara, de quem pagou ou recebeu. Compara o valor exato. (optional)
-    document: 12345678901,
+    document: 12345678909,
     // string | Nome do pagador ou recebedor. (optional)
     name: John Doe,
     // string | ID end-to-end do Pix. (optional)
@@ -728,7 +728,7 @@ async function example() {
     // number | Filtro por valor. Mínimo 0.01. (optional)
     amount: 15000,
     // string | CPF ou CNPJ (14 caracteres, numérico ou alfanumérico com letras maiúsculas), sem máscara, de quem pagou ou recebeu. Compara o valor exato. (optional)
-    document: 12345678901,
+    document: 12345678909,
     // string | Filtro por nome. (optional)
     name: Alice,
     // string | ID end-to-end do Pix. (optional)

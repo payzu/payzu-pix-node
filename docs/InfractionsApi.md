@@ -59,7 +59,7 @@ async function example() {
     // string | Quem abriu a infração, vários separados por vírgula.  `DEBITED_PARTICIPANT` `CREDITED_PARTICIPANT` (optional)
     reportedBy: DEBITED_PARTICIPANT,
     // string | CPF ou CNPJ do participante. (optional)
-    participantDocument: 12345678901,
+    participantDocument: 12345678909,
     // string | Nome do participante. (optional)
     participantName: John Doe,
     // 'createdAt' | 'updatedAt' | Campo de ordenação. (optional)

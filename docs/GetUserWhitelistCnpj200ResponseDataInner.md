@@ -20,7 +20,7 @@ import type { GetUserWhitelistCnpj200ResponseDataInner } from 'payzu-pix'
 // TODO: Update the object below with actual values
 const example = {
   "id": cuid_cnpj_wh_123,
-  "cnpj": 12345678000199,
+  "cnpj": 12345678000195,
   "description": Empresa Distribuidora,
   "active": true,
   "createdAt": 2026-08-08T10:00:00Z,
